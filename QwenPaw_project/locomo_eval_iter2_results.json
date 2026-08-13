@@ -1,0 +1,1448 @@
+{
+  "metrics": {
+    "total_qa": 30,
+    "accuracy": 0.13333333333333333,
+    "recall_at_1": 0.06666666666666667,
+    "recall_at_3": 0.1,
+    "recall_at_5": 0.13333333333333333,
+    "avg_latency": 3.020675953229268,
+    "per_category": {
+      "1": {
+        "label": "single_hop",
+        "count": 6,
+        "accuracy": 0.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 3.9006181557973227
+      },
+      "2": {
+        "label": "temporal",
+        "count": 7,
+        "accuracy": 0.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 4.430842433656965
+      },
+      "3": {
+        "label": "multi_hop",
+        "count": 2,
+        "accuracy": 0.5,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.5,
+        "avg_latency": 1.7766563892364502
+      },
+      "4": {
+        "label": "single_hop_variant",
+        "count": 9,
+        "accuracy": 0.3333333333333333,
+        "recall_at_1": 0.2222222222222222,
+        "recall_at_3": 0.3333333333333333,
+        "recall_at_5": 0.3333333333333333,
+        "avg_latency": 2.3382096025678845
+      },
+      "5": {
+        "label": "open_domain",
+        "count": 6,
+        "accuracy": 0.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 1.9339122374852498
+      }
+    }
+  },
+  "qa_results": [
+    {
+      "sample_id": "conv-26",
+      "category": 1,
+      "category_label": "single_hop",
+      "question": "What does Melanie do with her family on hikes?",
+      "zh_query": "梅兰妮和家人远足时都做些什么？",
+      "gold_answer": "Roast marshmallows, tell stories",
+      "evidence": [
+        "D16:4",
+        "D10:12"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「梅兰妮和家人远足时都做些什么？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.9838099479675293,
+      "judge_reason": "The retrieved context contains no information about Melanie's activities on hikes, such as roasting marshmallows or telling stories."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 1,
+      "category_label": "single_hop",
+      "question": "What activities does Melanie partake in?",
+      "zh_query": "梅兰妮参加哪些活动？",
+      "gold_answer": "pottery, camping, painting, swimming",
+      "evidence": [
+        "D5:4",
+        "D9:1",
+        "D1:12",
+        "D1:18"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，梅兰妮（推测为Caroline或相关人物）参与的活动包括：1）收养相关会议（如收养会议，且该会议坚定了其收养决心）；2）跨性别会议（认为最好的部分是意识到可以无惧地做自己，以及拥有过渡的勇气）；3）加入跨性别社区（找到接纳、爱与支持）；4）创作彩色玻璃窗（展示自己作为跨性别女性的旅程）。此外，她还在研究收养机构并申请了收养机构，但这些更偏向于行动而非活动。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.93099045753479,
+      "judge_reason": "The retrieved context mentions adoption, support groups, and art (stained glass), but none of the specific activities listed in the gold answer (pottery, camping, painting, swimming)."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 1,
+      "category_label": "single_hop",
+      "question": "What LGBTQ+ events has Caroline participated in?",
+      "zh_query": "Caroline参加过哪些LGBTQ+活动？",
+      "gold_answer": "Pride parade, school speech, support group",
+      "evidence": [
+        "D5:1",
+        "D8:17",
+        "D3:1",
+        "D1:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.05554435483870967
+        },
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.05539638831967213
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.055379586260733804
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.0536535409035409
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.05254250919117647
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，Caroline参与过与LGBTQ+相关的活动包括：1）参加收养会议（该会议与LGBTQ+群体收养相关，且因会议更加坚定了收养决心）；2）参加跨性别会议（她认为会议最好的部分是“拥有过渡的勇气”和“可以无惧地做自己”）；3）加入跨性别社区（在该社区中找到接纳、爱与支持）。此外，她还通过创作彩色玻璃窗来展示自己作为跨性别女性的旅程，这属于个人表达而非活动。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.897686004638672,
+      "judge_reason": "The retrieved context mentions support group and transgender conferences, but does not mention Pride parade or school speech, and the support group is not explicitly identified as an LGBTQ+ event."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Caroline and Melanie go to a pride fesetival together?",
+      "zh_query": "卡罗琳和梅兰妮是什么时候一起去的骄傲节？",
+      "gold_answer": 2022,
+      "evidence": [
+        "D12:15"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "检索到的记忆片段中未包含关于卡罗琳和梅兰妮一起去骄傲节的具体时间信息。现有记忆主要涉及卡罗琳的收养计划、跨性别会议体验、社区融入及艺术创作，但未提及与梅兰妮共同参加骄傲节的事件。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.546294212341309,
+      "judge_reason": "The retrieved context contains no mention of Caroline, Melanie, a pride festival, or the year 2022."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Caroline join a new activist group?",
+      "zh_query": "卡罗琳是什么时候加入一个新的活动组织的？",
+      "gold_answer": "The Tuesday before 20 July 2023",
+      "evidence": [
+        "D10:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，无法确定卡罗琳加入新活动组织的具体时间。检索结果仅显示她加入了跨性别社区（ent_d9b42fcc5476），但未提供加入时间。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.447446584701538,
+      "judge_reason": "The retrieved context contains no information about Caroline joining a new activist group or any date related to it."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Caroline meet up with her friends, family, and mentors?",
+      "zh_query": "卡罗琳是什么时候和她的朋友、家人以及导师们见面的？",
+      "gold_answer": "The week before 9 June 2023",
+      "evidence": [
+        "D3:11"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，没有找到关于卡罗琳与朋友、家人及导师见面时间的信息。检索内容主要涉及她的收养计划、跨性别会议体验、社区融入和艺术创作，但未包含任何会面时间或相关事件。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.94615912437439,
+      "judge_reason": "The retrieved context contains no information about when Caroline met with friends, family, and mentors; it only discusses adoption, support groups, and transgender conference experiences."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 3,
+      "category_label": "multi_hop",
+      "question": "What would Caroline's political leaning likely be?",
+      "zh_query": "卡罗琳的政治倾向可能会是什么？",
+      "gold_answer": "Liberal",
+      "evidence": [
+        "D12:1"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「卡罗琳的政治倾向可能会是什么？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": true,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": true,
+      "latency": 1.667447805404663,
+      "judge_reason": "The context indicates Caroline is a transgender woman involved in LGBTQ+ communities and adoption, which strongly suggests a liberal political leaning, consistent with the gold answer."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 3,
+      "category_label": "multi_hop",
+      "question": "Would Melanie be considered a member of the LGBTQ community?",
+      "zh_query": "梅兰妮会被认为是LGBTQ群体的一员吗？",
+      "gold_answer": "Likely no, she does not refer to herself as part of it",
+      "evidence": [],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "认为LGBTQ权利仍有大量工作需要推进",
+          "object_value": "1",
+          "_final_score": 0.04652088479676623
+        },
+        {
+          "predicate": "在徒步中遇到宗教保守派并感到不安",
+          "object_value": "ent_cb28130c0198",
+          "_final_score": 0.02987903225806451
+        },
+        {
+          "predicate": "通过绘画表达情感并发挥创造力",
+          "object_value": "1",
+          "_final_score": 0.0289453125
+        },
+        {
+          "predicate": "拥有接纳和支持她的人并因此感到安心",
+          "object_value": "1",
+          "_final_score": 0.027857142857142858
+        },
+        {
+          "predicate": "完成了另一个陶艺项目",
+          "object_value": "ent_a71a08e07154",
+          "_final_score": 0.027403846153846154
+        }
+      ],
+      "synth_answer": "关于「梅兰妮会被认为是LGBTQ群体的一员吗？」，找到以下记忆：\n[1] 认为LGBTQ权利仍有大量工作需要推进 → 1 (置信度90%)\n[2] 在徒步中遇到宗教保守派并感到不安 → ent_cb28130c0198 (置信度95%)\n[3] 通过绘画表达情感并发挥创造力 → 1 (置信度95%)\n[4] 拥有接纳和支持她的人并因此感到安心 → 1 (置信度90%)\n[5] 完成了另一个陶艺项目 → ent_a71a08e07154 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.8858649730682373,
+      "judge_reason": "The retrieved context does not contain any statement about Melanie's own LGBTQ identity or self-identification, so it cannot answer whether she is a member of the LGBTQ community."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "How did Melanie feel about her family after the accident?",
+      "zh_query": "事故发生后，梅兰妮对她的家人感觉如何？",
+      "gold_answer": "They are important and mean the world to her",
+      "evidence": [
+        "D18:5"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「事故发生后，梅兰妮对她的家人感觉如何？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.8052945137023926,
+      "judge_reason": "The retrieved context discusses adoption, support groups, and transgender identity, but none of the atoms mention Melanie's feelings about her family after the accident."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "What is Caroline excited about in the adoption process?",
+      "zh_query": "卡罗琳在收养过程中对什么感到兴奋？",
+      "gold_answer": "creating a family for kids who need one",
+      "evidence": [
+        "D2:14"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「卡罗琳在收养过程中对什么感到兴奋？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": true,
+      "recall_at_1": false,
+      "recall_at_3": true,
+      "recall_at_5": true,
+      "latency": 1.9828097820281982,
+      "judge_reason": "The retrieved context includes atoms stating Caroline's goal is to give kids a loving home and that she is researching adoption agencies to fulfill her dream of having a family, which semantically matches the gold answer 'creating a family for kids who need one'."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "What activity did Caroline used to do with her dad?",
+      "zh_query": "Caroline以前和她爸爸一起做什么活动？",
+      "gold_answer": "Horseback riding",
+      "evidence": [
+        "D13:7"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.056090692755156
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.055908580116340555
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.054662698412698406
+        },
+        {
+          "predicate": "申请了收养机构",
+          "object_value": "ent_256fdfb29c38",
+          "_final_score": 0.05347746394230769
+        },
+        {
+          "predicate": "加入跨性别社区并找到接纳、爱与支持",
+          "object_value": "ent_d9b42fcc5476",
+          "_final_score": 0.052348163030998845
+        }
+      ],
+      "synth_answer": "关于「Caroline以前和她爸爸一起做什么活动？」，找到以下记忆：\n[1] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[2] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[3] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)\n[4] 申请了收养机构 → ent_256fdfb29c38 (置信度95%)\n[5] 加入跨性别社区并找到接纳、爱与支持 → ent_d9b42fcc5476 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.851470708847046,
+      "judge_reason": "The retrieved context contains no mention of horseback riding or any activity with her dad; it focuses on adoption, LGBTQ community, art, and counseling."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "What was grandma's gift to Caroline?",
+      "zh_query": "奶奶送给卡罗琳的礼物是什么？",
+      "gold_answer": "necklace",
+      "evidence": [
+        "D4:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「奶奶送给卡罗琳的礼物是什么？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.9080283641815186,
+      "judge_reason": "The retrieved context contains no mention of grandma or a gift, let alone a necklace."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 5,
+      "category_label": "open_domain",
+      "question": "What did Melanie make for a local church?",
+      "zh_query": "梅兰妮为当地教堂做了什么？",
+      "gold_answer": "",
+      "evidence": [
+        "D14:17"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「梅兰妮为当地教堂做了什么？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.854039192199707,
+      "judge_reason": "The retrieved context contains no information about Melanie making something for a local church; it discusses support groups, adoption, and a stained glass window about her personal journey, but not for a church."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 5,
+      "category_label": "open_domain",
+      "question": "What activity did Melanie used to do with her dad?",
+      "zh_query": "梅兰妮以前常和她爸爸一起做什么活动？",
+      "gold_answer": "",
+      "evidence": [
+        "D13:7"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+          "object_value": "感到被接纳并给予勇气",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "选择收养机构的原因是帮助LGBTQ+群体收养",
+          "object_value": "ent_a7b4cd44d7b2",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「梅兰妮以前常和她爸爸一起做什么活动？」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[3] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[4] 选择收养机构的原因是帮助LGBTQ+群体收养 → ent_a7b4cd44d7b2 (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.9525997638702393,
+      "judge_reason": "The retrieved context contains no information about Melanie or any activity she did with her dad."
+    },
+    {
+      "sample_id": "conv-26",
+      "category": 5,
+      "category_label": "open_domain",
+      "question": "What does Melanie's necklace symbolize?",
+      "zh_query": "梅拉妮的项链象征着什么？",
+      "gold_answer": "",
+      "evidence": [
+        "D4:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "正在研究收养机构以实现组建家庭的梦想",
+          "object_value": "收养机构",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "目标是为孩子提供一个充满爱的家",
+          "object_value": "给孩子一个充满爱的家",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "因收养会议而更加坚定了收养的决心",
+          "object_value": "1",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "申请了收养机构",
+          "object_value": "ent_256fdfb29c38",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "加入跨性别社区并找到接纳、爱与支持",
+          "object_value": "ent_d9b42fcc5476",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「梅拉妮的项链象征着什么？」，找到以下记忆：\n[1] 正在研究收养机构以实现组建家庭的梦想 → 收养机构 (置信度95%)\n[2] 目标是为孩子提供一个充满爱的家 → 给孩子一个充满爱的家 (置信度95%)\n[3] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)\n[4] 申请了收养机构 → ent_256fdfb29c38 (置信度95%)\n[5] 加入跨性别社区并找到接纳、爱与支持 → ent_d9b42fcc5476 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.78444504737854,
+      "judge_reason": "The retrieved context contains no information about Melanie's necklace or its symbolism; it only discusses adoption, community, art, education, and self-care."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 1,
+      "category_label": "single_hop",
+      "question": "What does Jon's dance studio offer?",
+      "zh_query": "乔恩的舞蹈工作室提供什么？",
+      "gold_answer": "one-on-one metoring and training to dancers,  workshops and classes to local schools and centers",
+      "evidence": [
+        "D13:7",
+        "D8:13"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「乔恩的舞蹈工作室提供什么？」，找到以下记忆：\n[1] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)\n[2] 开设了线上服装店 → ent_4c69940ad380 (置信度95%)\n[3] 正在筹备开设舞蹈工作室 → ent_ec83630cebcf (置信度95%)\n[4] 计划于明天举行正式开业之夜 → 明天 (置信度95%)\n[5] 创建了舞蹈工作室并即将开业 → ent_ec83630cebcf (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.9449825286865234,
+      "judge_reason": "The retrieved context only mentions starting/preparing a dance studio, not the specific offerings (mentoring, training, workshops, classes) described in the gold answer."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 1,
+      "category_label": "single_hop",
+      "question": "Why did Gina decide to start her own clothing store?",
+      "zh_query": "为什么吉娜决定自己开一家服装店？",
+      "gold_answer": "She always loved fashion trends and finding unique pieces and she lost her job so decided it was time to start her own business.",
+      "evidence": [
+        "D6:8",
+        "D1:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，无法回答吉娜为什么决定自己开一家服装店。检索结果中仅提到她开设了线上服装店（[2]），但未提供任何关于她做出这一决定的原因或背景信息。其他记忆涉及舞蹈工作室的筹备和开业，以及失去银行家工作，但这些与服装店的决定没有直接关联。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.92966103553772,
+      "judge_reason": "The retrieved context mentions losing a job and starting a dance studio, but not a clothing store or the reasons (love of fashion trends and unique pieces) for starting one."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 1,
+      "category_label": "single_hop",
+      "question": "Which city have both Jean and John visited?",
+      "zh_query": "哪些城市是Jean和John都去过的？",
+      "gold_answer": "Rome",
+      "evidence": [
+        "D2:5",
+        "D15:1"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，没有任何关于Jean和John旅行城市的信息。所有记忆片段均围绕舞蹈工作室的筹备、开业、场地寻找以及银行家工作丢失等事件，未提及任何人物旅行记录或城市访问信息。因此无法回答哪些城市是Jean和John都去过的。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.716578960418701,
+      "judge_reason": "The retrieved context contains no mention of cities visited by Jean and John, nor any reference to Rome."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+      "zh_query": "乔恩什么时候去集市为他的舞蹈工作室争取更多曝光？",
+      "gold_answer": "24 April, 2023",
+      "evidence": [
+        "D10:1"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，没有找到关于乔恩去集市为舞蹈工作室争取曝光的具体信息。记忆中提到他计划下个月在附近节日表演（ep:ep_55c2a5042），但未提及集市活动。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.1292500495910645,
+      "judge_reason": "The retrieved context mentions preparing for a dance studio and a festival performance next month, but does not mention Jon going to a fair on 24 April 2023."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Jon start reading \"The Lean Startup\"?",
+      "zh_query": "乔恩是什么时候开始读《精益创业》的？",
+      "gold_answer": "May, 2023",
+      "evidence": [
+        "D12:6"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "检索到的记忆中没有明确提到乔恩开始阅读《精益创业》的具体时间。仅知道乔恩正在阅读《精益创业》（ep:ep_9eeb46124），并希望该书能为其业务提供建议，但未记录阅读开始的时间点。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.364202499389648,
+      "judge_reason": "The retrieved context mentions that Jon is reading 'The Lean Startup' but does not provide any date or time when he started reading it, so it does not answer the question."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Jon host a dance competition?",
+      "zh_query": "乔恩什么时候举办过舞蹈比赛？",
+      "gold_answer": "May, 2023",
+      "evidence": [
+        "D8:13"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，没有找到关于乔恩举办舞蹈比赛的信息。检索到的记忆主要涉及乔恩创业、开设舞蹈工作室、寻找场地、失去银行家工作以及计划表演等，但未提及任何舞蹈比赛。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.033433198928833,
+      "judge_reason": "The retrieved context discusses Jon's dance studio plans and a festival performance, but does not mention hosting a dance competition in May 2023."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 2,
+      "category_label": "temporal",
+      "question": "When did Gina open her online clothing store?",
+      "zh_query": "吉娜是什么时候开她的网店的？",
+      "gold_answer": "16 March, 2023",
+      "evidence": [
+        "D6:6"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "失去了银行家工作",
+          "object_value": "昨天",
+          "_final_score": 0.030692307692307692
+        }
+      ],
+      "synth_answer": "根据检索到的记忆，无法确定吉娜开设网店的具体时间。记忆片段[2]仅提到“开设了线上服装店”，但未提供任何时间信息（如日期、年份或相对时间）。其他相关记忆涉及舞蹈工作室的筹备和开业，但未提及网店时间。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.549111366271973,
+      "judge_reason": "The retrieved context mentions that Gina opened an online clothing store but does not provide the date (16 March, 2023)."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "What did Jon say about Gina's progress with her store?",
+      "zh_query": "Jon对Gina开店进展说了什么？",
+      "gold_answer": "hard work's paying off",
+      "evidence": [
+        "D3:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.056454918032786884
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.054518920595533496
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.054502898185483865
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.05432105654761904
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.0536535409035409
+        }
+      ],
+      "synth_answer": "关于「Jon对Gina开店进展说了什么？」，找到以下记忆：\n[1] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)\n[2] 开设了线上服装店 → ent_4c69940ad380 (置信度95%)\n[3] 计划于明天举行正式开业之夜 → 明天 (置信度95%)\n[4] 正在筹备开设舞蹈工作室 → ent_ec83630cebcf (置信度95%)\n[5] 创建了舞蹈工作室并即将开业 → ent_ec83630cebcf (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.8988983631134033,
+      "judge_reason": "The retrieved context does not mention Jon's comment about Gina's store progress or 'hard work's paying off'; it focuses on Jon's own dance studio and other unrelated details."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "What made Gina choose the furniture and decor for her store?",
+      "zh_query": "是什么让Gina为她的店铺选择了这些家具和装饰？",
+      "gold_answer": "personal style and customer comfort",
+      "evidence": [
+        "D3:6"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.055908580116340555
+        },
+        {
+          "predicate": "承诺会一直支持Gina",
+          "object_value": "ent_0acc73b19d9f",
+          "_final_score": 0.04865151515151515
+        },
+        {
+          "predicate": "将舞蹈和时尚结合以展示创造力并分享热爱",
+          "object_value": "true",
+          "_final_score": 0.04841107236268526
+        },
+        {
+          "predicate": "当前主要目标是扩大客户群",
+          "object_value": "true",
+          "_final_score": 0.04771111111111111
+        },
+        {
+          "predicate": "确认参加舞蹈比赛",
+          "object_value": "ent_8223b0314c79",
+          "_final_score": 0.044528526875802596
+        }
+      ],
+      "synth_answer": "检索到的记忆中没有关于Gina为店铺选择家具和装饰的具体原因。现有记忆仅涉及店铺的创办背景、目标、合作计划等，未包含任何关于家具或装饰选择的信息。",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 4.26483678817749,
+      "judge_reason": "The retrieved context does not mention anything about Gina's choice of furniture and decor for her store, nor does it reference personal style or customer comfort."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "What is Jon working on opening?",
+      "zh_query": "Jon正在忙着开什么？",
+      "gold_answer": "a dance studio",
+      "evidence": [
+        "D15:3"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.056454918032786884
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.054502898185483865
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.05432105654761904
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.0536535409035409
+        },
+        {
+          "predicate": "失去了银行家工作",
+          "object_value": "昨天",
+          "_final_score": 0.049502635046113304
+        }
+      ],
+      "synth_answer": "关于「Jon正在忙着开什么？」，找到以下记忆：\n[1] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)\n[2] 计划于明天举行正式开业之夜 → 明天 (置信度95%)\n[3] 正在筹备开设舞蹈工作室 → ent_ec83630cebcf (置信度95%)\n[4] 创建了舞蹈工作室并即将开业 → ent_ec83630cebcf (置信度95%)\n[5] 失去了银行家工作 → 昨天 (置信度95%)",
+      "hit": true,
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_5": true,
+      "latency": 1.816464900970459,
+      "judge_reason": "The retrieved context repeatedly states that Jon is starting/opening a dance studio, which matches the gold answer."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "Why did Jon shut down his bank account?",
+      "zh_query": "为什么乔恩要注销他的银行账户？",
+      "gold_answer": "for his business",
+      "evidence": [
+        "D8:1"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "检索到的记忆中没有提到乔恩注销银行账户的相关信息。记忆片段仅涉及创业、舞蹈工作室筹备、失去银行家工作等事件，但未包含注销银行账户的具体原因。",
+      "hit": true,
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_5": true,
+      "latency": 3.798788547515869,
+      "judge_reason": "The context mentions Jon starting his own business and opening a dance studio, which aligns with the gold answer 'for his business'."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 4,
+      "category_label": "single_hop_variant",
+      "question": "How do Jon and Gina both like to destress?",
+      "zh_query": "乔恩和吉娜都喜欢用什么方式减压？",
+      "gold_answer": "by dancing",
+      "evidence": [
+        "D1:7",
+        "D1:6"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「乔恩和吉娜都喜欢用什么方式减压？」，找到以下记忆：\n[1] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)\n[2] 开设了线上服装店 → ent_4c69940ad380 (置信度95%)\n[3] 正在筹备开设舞蹈工作室 → ent_ec83630cebcf (置信度95%)\n[4] 计划于明天举行正式开业之夜 → 明天 (置信度95%)\n[5] 创建了舞蹈工作室并即将开业 → ent_ec83630cebcf (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.717294454574585,
+      "judge_reason": "The retrieved context discusses Jon's dance studio business, not how Jon and Gina both like to destress, and does not mention dancing as a stress-relief activity for both."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 5,
+      "category_label": "open_domain",
+      "question": "What temporary job did Gina take to cover expenses?",
+      "zh_query": "吉娜为了支付开销做了什么临时工作？",
+      "gold_answer": "",
+      "evidence": [
+        "D18:2"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "计划于明天举行正式开业之夜",
+          "object_value": "明天",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.031788461538461536
+        }
+      ],
+      "synth_answer": "关于「吉娜为了支付开销做了什么临时工作？」，找到以下记忆：\n[1] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)\n[2] 开设了线上服装店 → ent_4c69940ad380 (置信度95%)\n[3] 正在筹备开设舞蹈工作室 → ent_ec83630cebcf (置信度95%)\n[4] 计划于明天举行正式开业之夜 → 明天 (置信度95%)\n[5] 创建了舞蹈工作室并即将开业 → ent_ec83630cebcf (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 2.045665979385376,
+      "judge_reason": "The retrieved context mentions losing a banker job and starting a dance studio, but does not mention any temporary job taken to cover expenses."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 5,
+      "category_label": "open_domain",
+      "question": "What kind of professional experience did Jon get accepted for on May 23, 2023?",
+      "zh_query": "乔恩在2023年5月23日被接受的是哪种专业经验？",
+      "gold_answer": "",
+      "evidence": [
+        "D12:1"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "计划下个月在附近节日表演",
+          "object_value": "ent_1d8c263a8029",
+          "_final_score": 0.048116698292220116
+        },
+        {
+          "predicate": "下个月举办舞蹈比赛以展示本地人才",
+          "object_value": "ent_8223b0314c79",
+          "_final_score": 0.047056443245486614
+        },
+        {
+          "predicate": "计划在未来几个月与时尚博主和网红合作",
+          "object_value": "true",
+          "_final_score": 0.04454545454545454
+        },
+        {
+          "predicate": "失去了DoorDash的工作",
+          "object_value": "本月",
+          "_final_score": 0.04072454637096774
+        },
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        }
+      ],
+      "synth_answer": "关于「乔恩在2023年5月23日被接受的是哪种专业经验？」，找到以下记忆：\n[1] 计划下个月在附近节日表演 → ent_1d8c263a8029 (置信度90%)\n[2] 下个月举办舞蹈比赛以展示本地人才 → ent_8223b0314c79 (置信度95%)\n[3] 计划在未来几个月与时尚博主和网红合作 → true (置信度90%)\n[4] 失去了DoorDash的工作 → 本月 (置信度95%)\n[5] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 2.013843297958374,
+      "judge_reason": "The retrieved context does not mention Jon being accepted for any professional experience on May 23, 2023; it only discusses dance performances, competitions, a dance studio, and other unrelated activities."
+    },
+    {
+      "sample_id": "conv-30",
+      "category": 5,
+      "category_label": "open_domain",
+      "question": "How does Gina use the clipboard with a notepad attached to it?",
+      "zh_query": "吉娜如何使用带有记事本夹着的剪贴板？",
+      "gold_answer": "",
+      "evidence": [
+        "D13:11"
+      ],
+      "retrieved_count": 10,
+      "retrieved_atoms": [
+        {
+          "predicate": "决定创业并计划开设舞蹈工作室",
+          "object_value": "ent_692561f54f3c",
+          "_final_score": 0.03387295081967213
+        },
+        {
+          "predicate": "开设了线上服装店",
+          "object_value": "ent_4c69940ad380",
+          "_final_score": 0.033326612903225805
+        },
+        {
+          "predicate": "正在筹备开设舞蹈工作室",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.03279761904761904
+        },
+        {
+          "predicate": "创建了舞蹈工作室并即将开业",
+          "object_value": "ent_ec83630cebcf",
+          "_final_score": 0.032285156249999995
+        },
+        {
+          "predicate": "失去了银行家工作",
+          "object_value": "昨天",
+          "_final_score": 0.030692307692307692
+        }
+      ],
+      "synth_answer": "关于「吉娜如何使用带有记事本夹着的剪贴板？」，找到以下记忆：\n[1] 决定创业并计划开设舞蹈工作室 → ent_692561f54f3c (置信度95%)\n[2] 开设了线上服装店 → ent_4c69940ad380 (置信度95%)\n[3] 正在筹备开设舞蹈工作室 → ent_ec83630cebcf (置信度95%)\n[4] 创建了舞蹈工作室并即将开业 → ent_ec83630cebcf (置信度95%)\n[5] 失去了银行家工作 → 昨天 (置信度95%)",
+      "hit": false,
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_5": false,
+      "latency": 1.9528801441192627,
+      "judge_reason": "The retrieved context contains no information about Gina using a clipboard with a notepad attached to it."
+    }
+  ]
+}

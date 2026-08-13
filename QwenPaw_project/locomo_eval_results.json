@@ -1,0 +1,1590 @@
+{
+  "metrics": {
+    "total_qa": 30,
+    "accuracy": 0.16666666666666666,
+    "recall_at_1": 0.03333333333333333,
+    "recall_at_3": 0.06666666666666667,
+    "recall_at_5": 0.06666666666666667,
+    "avg_latency": 3.0776886701583863,
+    "per_category": {
+      "1": {
+        "label": "single_hop",
+        "count": 6,
+        "accuracy": 0.16666666666666666,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 3.5187931458155313
+      },
+      "2": {
+        "label": "temporal",
+        "count": 7,
+        "accuracy": 0.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 4.648098707199097
+      },
+      "3": {
+        "label": "multi_hop",
+        "count": 2,
+        "accuracy": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 1.751940369606018
+      },
+      "4": {
+        "label": "single_hop_variant",
+        "count": 9,
+        "accuracy": 0.2222222222222222,
+        "recall_at_1": 0.1111111111111111,
+        "recall_at_3": 0.2222222222222222,
+        "recall_at_5": 0.2222222222222222,
+        "avg_latency": 2.558432102203369
+      },
+      "5": {
+        "label": "open_domain",
+        "count": 6,
+        "accuracy": 0.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "avg_latency": 2.025240103403727
+      }
+    }
+  },
+  "sample_results": [
+    {
+      "sample_id": "conv-26",
+      "qa_results": [
+        {
+          "sample_id": "conv-26",
+          "category": 1,
+          "category_label": "single_hop",
+          "question": "What does Melanie do with her family on hikes?",
+          "gold_answer": "Roast marshmallows, tell stories",
+          "evidence": [
+            "D16:4",
+            "D10:12"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What does Melanie do with her family on hikes?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.0193135738372803,
+          "judge_reason": "The retrieved context contains no information about Melanie's family hikes, roasting marshmallows, or telling stories."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 1,
+          "category_label": "single_hop",
+          "question": "What activities does Melanie partake in?",
+          "gold_answer": "pottery, camping, painting, swimming",
+          "evidence": [
+            "D5:4",
+            "D9:1",
+            "D1:12",
+            "D1:18"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "根据检索到的记忆，Melanie（即Caroline）参与的活动包括：参加LGBTQ+骄傲游行（并认为有勇气进行性别过渡是其中最好的部分之一）、制作彩绘玻璃窗（展示自己作为跨性别女性的旅程）、筹备LGBTQ艺术展、申请收养机构（迈出成为母亲的第一步）、参加收养会议（并因此坚定了收养决心）。此外，她对心理咨询和心理健康工作感兴趣，并承诺继续使用自己的声音推动改变。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 5.134364366531372,
+          "judge_reason": "The retrieved context does not mention any of the activities listed in the gold answer (pottery, camping, painting, swimming)."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 1,
+          "category_label": "single_hop",
+          "question": "What LGBTQ+ events has Caroline participated in?",
+          "gold_answer": "Pride parade, school speech, support group",
+          "evidence": [
+            "D5:1",
+            "D8:17",
+            "D3:1",
+            "D1:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "根据检索到的记忆，Caroline 参与过的 LGBTQ+ 相关活动包括：参加 LGBTQ+ 骄傲游行（其中最好的部分之一是她有勇气进行性别过渡），以及正在筹备一个 LGBTQ 艺术展。此外，她决定转变并加入跨性别社区，并制作彩绘玻璃窗来展示自己作为跨性别女性的旅程。",
+          "hit": true,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.514657974243164,
+          "judge_reason": "The context mentions participation in a pride parade (atom 6) and a support group (atom 1), which are two of the three gold events, and the third (school speech) is not explicitly mentioned but the context is partially consistent."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Caroline and Melanie go to a pride fesetival together?",
+          "gold_answer": 2022,
+          "evidence": [
+            "D12:15"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆中没有提到Caroline和Melanie一起去骄傲节的具体时间。记忆片段[6]提到Caroline参加LGBTQ+骄傲游行，但未提及同行者或具体日期。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.214832544326782,
+          "judge_reason": "The retrieved context does not mention Caroline and Melanie going to a pride festival together, nor does it provide the year 2022."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Caroline join a new activist group?",
+          "gold_answer": "The Tuesday before 20 July 2023",
+          "evidence": [
+            "D10:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "根据检索到的记忆，没有找到关于Caroline加入新活动团体（activist group）的具体时间信息。记忆片段中提到了她参与LGBTQ+骄傲游行、筹备LGBTQ艺术展、以及承诺使用自己的声音推动改变，但这些均未明确提及加入某个活动团体的时间。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.213842153549194,
+          "judge_reason": "The retrieved context contains no information about Caroline joining a new activist group or any date related to that event."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Caroline meet up with her friends, family, and mentors?",
+          "gold_answer": "The week before 9 June 2023",
+          "evidence": [
+            "D3:11"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "根据检索到的记忆图谱片段，没有找到关于Caroline与朋友、家人和导师见面时间的具体信息。检索内容主要涉及她的性别过渡、收养计划、艺术创作和心理健康工作等个人经历，但未包含任何关于会面时间或事件的记录。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.299673557281494,
+          "judge_reason": "The retrieved context contains no information about when Caroline met up with her friends, family, and mentors."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 3,
+          "category_label": "multi_hop",
+          "question": "What would Caroline's political leaning likely be?",
+          "gold_answer": "Liberal",
+          "evidence": [
+            "D12:1"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "申请了收养机构，迈出成为母亲的第一步",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What would Caroline's political leaning likely be?」，找到以下记忆：\n[1] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[2] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[3] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[4] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)\n[5] 申请了收养机构，迈出成为母亲的第一步 → true (置信度95%)",
+          "hit": true,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.7905731201171875,
+          "judge_reason": "The context includes involvement in LGBTQ community and art, which aligns with liberal political leaning, consistent with the gold answer."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 3,
+          "category_label": "multi_hop",
+          "question": "Would Melanie be considered a member of the LGBTQ community?",
+          "gold_answer": "Likely no, she does not refer to herself as part of it",
+          "evidence": [],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「Would Melanie be considered a member of the LGBTQ community?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95",
+          "hit": true,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.7133076190948486,
+          "judge_reason": "The context includes multiple atoms stating the person is a transgender woman and part of the LGBTQ community, which contradicts the gold answer that she is likely not a member."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "How did Melanie feel about her family after the accident?",
+          "gold_answer": "They are important and mean the world to her",
+          "evidence": [
+            "D18:5"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「How did Melanie feel about her family after the accident?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.0728402137756348,
+          "judge_reason": "The retrieved context contains no information about Melanie's feelings toward her family after the accident; it focuses on other topics like support groups, adoption, and LGBTQ+ identity."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "What is Caroline excited about in the adoption process?",
+          "gold_answer": "creating a family for kids who need one",
+          "evidence": [
+            "D2:14"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What is Caroline excited about in the adoption process?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": true,
+          "recall_at_1": false,
+          "recall_at_3": true,
+          "recall_at_5": true,
+          "latency": 2.0350611209869385,
+          "judge_reason": "Atom [3] directly states Caroline's dream to have a family and give a loving home to kids who need it, which matches the gold answer."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "What activity did Caroline used to do with her dad?",
+          "gold_answer": "Horseback riding",
+          "evidence": [
+            "D13:7"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What activity did Caroline used to do with her dad?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.9184777736663818,
+          "judge_reason": "The retrieved context contains no mention of horseback riding or any activity with Caroline's dad."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "What was grandma's gift to Caroline?",
+          "gold_answer": "necklace",
+          "evidence": [
+            "D4:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What was grandma's gift to Caroline?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.8248343467712402,
+          "judge_reason": "The retrieved context contains no mention of grandma's gift or a necklace, so it does not answer the question."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 5,
+          "category_label": "open_domain",
+          "question": "What did Melanie make for a local church?",
+          "gold_answer": "",
+          "evidence": [
+            "D14:17"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What did Melanie make for a local church?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.885873556137085,
+          "judge_reason": "The retrieved context does not mention Melanie making anything for a local church; it discusses personal experiences, adoption, and an LGBTQ art show, but no church-related activity."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 5,
+          "category_label": "open_domain",
+          "question": "What activity did Melanie used to do with her dad?",
+          "gold_answer": "",
+          "evidence": [
+            "D13:7"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What activity did Melanie used to do with her dad?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.8705523014068604,
+          "judge_reason": "The retrieved context contains no information about Melanie or any activity she did with her dad."
+        },
+        {
+          "sample_id": "conv-26",
+          "category": 5,
+          "category_label": "open_domain",
+          "question": "What does Melanie's necklace symbolize?",
+          "gold_answer": "",
+          "evidence": [
+            "D4:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What does Melanie's necklace symbolize?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.040877342224121,
+          "judge_reason": "The retrieved context does not mention Melanie's necklace or its symbolism; it discusses unrelated topics such as support groups, counseling, adoption, and art projects."
+        }
+      ],
+      "db_stats": {
+        "episodes": 45,
+        "active_atoms": 317,
+        "entities": 75,
+        "topics": 41
+      }
+    },
+    {
+      "sample_id": "conv-30",
+      "qa_results": [
+        {
+          "sample_id": "conv-30",
+          "category": 1,
+          "category_label": "single_hop",
+          "question": "What does Jon's dance studio offer?",
+          "gold_answer": "one-on-one metoring and training to dancers,  workshops and classes to local schools and centers",
+          "evidence": [
+            "D13:7",
+            "D8:13"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What does Jon's dance studio offer?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.9489860534667969,
+          "judge_reason": "The retrieved context contains no information about Jon's dance studio or its offerings."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 1,
+          "category_label": "single_hop",
+          "question": "Why did Gina decide to start her own clothing store?",
+          "gold_answer": "She always loved fashion trends and finding unique pieces and she lost her job so decided it was time to start her own business.",
+          "evidence": [
+            "D6:8",
+            "D1:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆图谱片段中没有任何关于Gina决定开设自己服装店的信息。所有记忆均与Caroline相关，涉及性别过渡、收养、心理咨询、艺术创作等主题，未提及Gina或服装店。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.928965091705322,
+          "judge_reason": "The retrieved context contains no information about Gina deciding to start her own clothing store, her love of fashion, or losing her job."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 1,
+          "category_label": "single_hop",
+          "question": "Which city have both Jean and John visited?",
+          "gold_answer": "Rome",
+          "evidence": [
+            "D2:5",
+            "D15:1"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「Which city have both Jean and John visited?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.566471815109253,
+          "judge_reason": "The retrieved context contains no information about Jean, John, or any city they visited, so it cannot answer the question."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+          "gold_answer": "24 April, 2023",
+          "evidence": [
+            "D10:1"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆片段中没有任何关于Jon去集市（fair）推广舞蹈工作室的信息。所有记忆均与Caroline的经历相关（如性别过渡、收养、艺术展等），未涉及Jon或舞蹈工作室。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 5.298631906509399,
+          "judge_reason": "The retrieved context contains no information about Jon going to a fair for his dance studio or any date related to that event."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Jon start reading \"The Lean Startup\"?",
+          "gold_answer": "May, 2023",
+          "evidence": [
+            "D12:6"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆图谱片段中没有任何关于Jon或《The Lean Startup》的信息，无法回答该问题。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.963597774505615,
+          "judge_reason": "The retrieved context contains no information about Jon, reading, or 'The Lean Startup', and does not mention any date such as May 2023."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Jon host a dance competition?",
+          "gold_answer": "May, 2023",
+          "evidence": [
+            "D8:13"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆图谱中没有任何关于Jon举办舞蹈比赛的信息。所有记忆片段均与Caroline的性别过渡、收养计划、心理咨询兴趣、LGBTQ+艺术活动等相关，未涉及Jon或舞蹈比赛。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.829672336578369,
+          "judge_reason": "The retrieved context contains no information about Jon hosting a dance competition or any date in May 2023."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 2,
+          "category_label": "temporal",
+          "question": "When did Gina open her online clothing store?",
+          "gold_answer": "16 March, 2023",
+          "evidence": [
+            "D6:6"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆片段中没有任何关于Gina开设在线服装店的信息。所有记忆均与Caroline相关，涉及性别过渡、收养、心理咨询、艺术创作等主题，未提及Gina或服装店。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 4.716440677642822,
+          "judge_reason": "The retrieved context contains no information about Gina or the opening date of an online clothing store."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "What did Jon say about Gina's progress with her store?",
+          "gold_answer": "hard work's paying off",
+          "evidence": [
+            "D3:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "决定创业开设舞蹈工作室",
+              "object_value": "ent_e51d06c81c23",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "开设了线上服装店",
+              "object_value": "ent_3500a9ac67ae",
+              "subject_id": "ent_a9c2d32e98fa",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "决定无论如何都要继续追求梦想",
+              "object_value": "true",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "正在筹备舞蹈工作室",
+              "object_value": "ent_8409282b8165",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "计划于明天举行正式开业之夜",
+              "object_value": "明天",
+              "subject_id": "ent_8409282b8165",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What did Jon say about Gina's progress with her store?」，找到以下记忆：\n[1] 决定创业开设舞蹈工作室 → ent_e51d06c81c23 (置信度95%)\n[2] 开设了线上服装店 → ent_3500a9ac67ae (置信度95%)\n[3] 决定无论如何都要继续追求梦想 → true (置信度95%)\n[4] 正在筹备舞蹈工作室 → ent_8409282b8165 (置信度95%)\n[5] 计划于明天举行正式开业之夜 → 明天 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.3680293560028076,
+          "judge_reason": "The retrieved context does not contain any statement from Jon about Gina's progress with her store; it only mentions Gina's own activities and plans."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "What made Gina choose the furniture and decor for her store?",
+          "gold_answer": "personal style and customer comfort",
+          "evidence": [
+            "D3:6"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "决定创业开设舞蹈工作室",
+              "object_value": "ent_e51d06c81c23",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "开设了线上服装店",
+              "object_value": "ent_3500a9ac67ae",
+              "subject_id": "ent_a9c2d32e98fa",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "决定无论如何都要继续追求梦想",
+              "object_value": "true",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "正在筹备舞蹈工作室",
+              "object_value": "ent_8409282b8165",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "计划于明天举行正式开业之夜",
+              "object_value": "明天",
+              "subject_id": "ent_8409282b8165",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "根据检索到的记忆，没有找到任何关于Gina选择店铺家具和装饰的信息。检索到的记忆主要涉及她创业开设舞蹈工作室、线上服装店、失去银行家工作、比赛获奖、开业计划等，但均未提及家具或装饰的选择依据。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 5.26535964012146,
+          "judge_reason": "The retrieved context contains no information about Gina's choice of furniture and decor for her store, nor about personal style or customer comfort."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "What is Jon working on opening?",
+          "gold_answer": "a dance studio",
+          "evidence": [
+            "D15:3"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "决定创业开设舞蹈工作室",
+              "object_value": "ent_e51d06c81c23",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "开设了线上服装店",
+              "object_value": "ent_3500a9ac67ae",
+              "subject_id": "ent_a9c2d32e98fa",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "决定无论如何都要继续追求梦想",
+              "object_value": "true",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "正在筹备舞蹈工作室",
+              "object_value": "ent_8409282b8165",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "计划于明天举行正式开业之夜",
+              "object_value": "明天",
+              "subject_id": "ent_8409282b8165",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What is Jon working on opening?」，找到以下记忆：\n[1] 决定创业开设舞蹈工作室 → ent_e51d06c81c23 (置信度95%)\n[2] 开设了线上服装店 → ent_3500a9ac67ae (置信度95%)\n[3] 决定无论如何都要继续追求梦想 → true (置信度95%)\n[4] 正在筹备舞蹈工作室 → ent_8409282b8165 (置信度95%)\n[5] 计划于明天举行正式开业之夜 → 明天 (置信度95%)",
+          "hit": true,
+          "recall_at_1": true,
+          "recall_at_3": true,
+          "recall_at_5": true,
+          "latency": 1.9180197715759277,
+          "judge_reason": "The retrieved context explicitly states Jon is starting and prepping for a dance studio, which matches the gold answer."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "Why did Jon shut down his bank account?",
+          "gold_answer": "for his business",
+          "evidence": [
+            "D8:1"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "检索到的记忆图谱片段中没有任何关于Jon关闭银行账户的信息。所有记忆片段均与Caroline的经历相关（如性别过渡、收养、心理咨询等），未涉及Jon或银行账户相关内容。因此，无法回答该问题。",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 3.8644790649414062,
+          "judge_reason": "The retrieved context contains no information about Jon or his bank account, and none of the atoms relate to the reason for shutting down a bank account."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 4,
+          "category_label": "single_hop_variant",
+          "question": "How do Jon and Gina both like to destress?",
+          "gold_answer": "by dancing",
+          "evidence": [
+            "D1:7",
+            "D1:6"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「How do Jon and Gina both like to destress?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 1.7587876319885254,
+          "judge_reason": "The retrieved context contains no information about Jon and Gina or their methods of destressing, and does not mention dancing."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 5,
+          "category_label": "open_domain",
+          "question": "What temporary job did Gina take to cover expenses?",
+          "gold_answer": "",
+          "evidence": [
+            "D18:2"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What temporary job did Gina take to cover expenses?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.084091901779175,
+          "judge_reason": "The retrieved context contains no information about Gina's temporary job to cover expenses."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 5,
+          "category_label": "open_domain",
+          "question": "What kind of professional experience did Jon get accepted for on May 23, 2023?",
+          "gold_answer": "",
+          "evidence": [
+            "D12:1"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "决定转变并加入跨性别社区",
+              "object_value": "ent_f262f2ea12a1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "决定创业开设舞蹈工作室",
+              "object_value": "ent_e51d06c81c23",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "开设了线上服装店",
+              "object_value": "ent_3500a9ac67ae",
+              "subject_id": "ent_a9c2d32e98fa",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "决定无论如何都要继续追求梦想",
+              "object_value": "true",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "正在筹备舞蹈工作室",
+              "object_value": "ent_8409282b8165",
+              "subject_id": "ent_05408a639577",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「What kind of professional experience did Jon get accepted for on May 23, 2023?」，找到以下记忆：\n[1] 决定转变并加入跨性别社区 → ent_f262f2ea12a1 (置信度95%)\n[2] 决定创业开设舞蹈工作室 → ent_e51d06c81c23 (置信度95%)\n[3] 开设了线上服装店 → ent_3500a9ac67ae (置信度95%)\n[4] 决定无论如何都要继续追求梦想 → true (置信度95%)\n[5] 正在筹备舞蹈工作室 → ent_8409282b8165 (置信度95%)",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.2353427410125732,
+          "judge_reason": "The retrieved context does not mention Jon or any professional experience accepted on May 23, 2023; it contains unrelated personal decisions and plans."
+        },
+        {
+          "sample_id": "conv-30",
+          "category": 5,
+          "category_label": "open_domain",
+          "question": "How does Gina use the clipboard with a notepad attached to it?",
+          "gold_answer": "",
+          "evidence": [
+            "D13:11"
+          ],
+          "retrieved_count": 10,
+          "retrieved_atoms": [
+            {
+              "predicate": "让Caroline感到被接纳并给予她拥抱自我的勇气",
+              "object_value": "感到被接纳并给予勇气",
+              "subject_id": "ent_664973e8f2cb",
+              "_final_score": 0.23360655737704916
+            },
+            {
+              "predicate": "对心理咨询和心理健康工作感兴趣",
+              "object_value": "心理咨询和心理健康工作",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22983870967741934
+            },
+            {
+              "predicate": "梦想组建家庭并给需要帮助的孩子一个充满爱的家",
+              "object_value": "组建家庭并给需要帮助的孩子一个充满爱的家",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22619047619047616
+            },
+            {
+              "predicate": "承诺继续使用自己的声音来推动改变并鼓舞他人",
+              "object_value": "true",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.22265625
+            },
+            {
+              "predicate": "因收养会议而更加坚定了收养的决心",
+              "object_value": "1",
+              "subject_id": "ent_a0427d8e58b9",
+              "_final_score": 0.21923076923076923
+            }
+          ],
+          "synth_answer": "关于「How does Gina use the clipboard with a notepad attached to it?」，找到以下记忆：\n[1] 让Caroline感到被接纳并给予她拥抱自我的勇气 → 感到被接纳并给予勇气 (置信度95%)\n[2] 对心理咨询和心理健康工作感兴趣 → 心理咨询和心理健康工作 (置信度95%)\n[3] 梦想组建家庭并给需要帮助的孩子一个充满爱的家 → 组建家庭并给需要帮助的孩子一个充满爱的家 (置信度95%)\n[4] 承诺继续使用自己的声音来推动改变并鼓舞他人 → true (置信度95%)\n[5] 因收养会议而更加坚定了收养的决心 → 1 (置信度",
+          "hit": false,
+          "recall_at_1": false,
+          "recall_at_3": false,
+          "recall_at_5": false,
+          "latency": 2.034702777862549,
+          "judge_reason": "The retrieved context contains no information about Gina using a clipboard with a notepad attached to it."
+        }
+      ],
+      "db_stats": {
+        "episodes": 32,
+        "active_atoms": 554,
+        "entities": 104,
+        "topics": 68
+      }
+    }
+  ]
+}

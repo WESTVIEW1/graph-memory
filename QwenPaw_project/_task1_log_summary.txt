@@ -1,0 +1,205 @@
+日志文件: e:\平安银行\C端投顾\记忆\GraphMemory0808\QwenPaw_project\_server_stdout.log
+总行数: 1977
+============================================================
+最近 200 行:
+============================================================
+INFO QwenPaw_project\qwenpaw\agents\context\scroll\manager.py:386 | 2026-08-11 23:28:31 | scroll: compact timing outcome=below_trigger total=1.8ms persist=0.4ms prepare_input=1.0ms count_tokens=0.3ms
+INFO:     127.0.0.1:58058 - "GET /api/console/chat/task/task-fe7ec2d7e609 HTTP/1.1" 200 OK
+
+🤖 [23:28:33] Bot (MessageType.REASONING)
+I've updated the MEMORY.md file with the user's basic information. Now let me confirm to the user that I've remembered their info.
+
+As the memory graph construction assistant, I've identified the verifiable fact: user is 李雷, works at Ping An Bank, responsible for investment advisory business. This is directly stated by the user.
+
+Let me respond confirming this.
+
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-11 23:28:34 | Episode created: ep_4ab2eeea6209 (2 msgs)
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:275 | 2026-08-11 23:28:34 | Saved session state to C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+
+🤖 [23:28:34] Bot (MessageType.MESSAGE)
+已经记下了！✅
+
+我为你建立了基本档案，并沉淀到长期记忆中：
+
+- **姓名**：李雷
+- **工作单位**：平安银行
+- **负责业务**：投顾业务
+
+这条信息的来源是你本人主动告知（2026-08-11），属于高置信度事实。以后在对话中我会记得你在这家银行做投顾相关的工作背景。
+
+如果还有更多想让我记住的偏好、常用工具或工作习惯，随时告诉我，我会一并整理进记忆库。
+
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:426 | 2026-08-11 23:28:34 | Get session state dict from C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+📝 Turn 11.0K (in 10.8K · out 211) · Context 1.4K / 131.1K (1.0%)
+INFO QwenPaw_project\qwenpaw\app\channels\base.py:1715 | 2026-08-11 23:28:34 | Usage for session task1_e2e_session: {'provider_id': 'deepseek', 'model_name': 'deepseek-v4-flash', 'prompt_tokens': 10832, 'completion_tokens': 211, 'total_tokens': 11043, 'context_size': 131072, 'compact_threshold': 0.8}
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:380 | 2026-08-11 23:28:34 | Updated session state key 'agent.state' in C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+INFO QwenPaw_project\qwenpaw\app\channels\console\channel.py:465 | 2026-08-11 23:28:34 | console stream done: event_count=1102 has_response=True
+INFO:     127.0.0.1:64563 - "GET /api/console/chat/task/task-fe7ec2d7e609 HTTP/1.1" 200 OK
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-11 23:28:44 | Slow path done for ep_4ab2eeea6209: entities=3, atoms={'added': 3, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO:     127.0.0.1:55489 - "POST /api/console/chat/task HTTP/1.1" 200 OK
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:306 | 2026-08-11 23:28:54 | Load session state from C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+INFO QwenPaw_project\qwenpaw\runtime\builder.py:478 | 2026-08-11 23:28:54 | Governance started: dir=C:\Users\wzlin\.qwenpaw\workspaces\default
+INFO QwenPaw_project\qwenpaw\agents\context\__init__.py:151 | 2026-08-11 23:28:54 | scroll: wiring components (workspace_dir=C:\Users\wzlin\.qwenpaw\workspaces\default, session_id=task1_e2e_session)
+INFO QwenPaw_project\qwenpaw\runtime\builder.py:922 | 2026-08-11 23:28:54 | scroll: sandbox unavailable or disabled for recall_history_python — registering only the structured recall_history tool (no approval prompt, works without a sandbox)
+INFO QwenPaw_project\qwenpaw\runtime\builder.py:377 | 2026-08-11 23:28:54 | builder: built agent for session=task1_e2e_session agent=default model=deepseek/deepseek-v4-flash tools=23
+INFO QwenPaw_project\qwenpaw\agents\context\scroll\manager.py:386 | 2026-08-11 23:28:54 | scroll: compact timing outcome=below_trigger total=4.9ms persist=3.4ms prepare_input=1.0ms count_tokens=0.5ms
+INFO:     127.0.0.1:56529 - "GET /api/console/chat/task/task-e17ae045e81e HTTP/1.1" 200 OK
+
+🤖 [23:28:56] Bot (MessageType.REASONING)
+The memory search found the previous recorded facts about the user. Now the user is adding more info: they're researching memory graph technology, using DeepSeek model, and that's their research direction.
+
+I should update the MEMORY.md file to include this new information about their research direction. Let me update the file.
+
+
+🤖 [23:28:57] Bot (MessageType.MESSAGE)
+明白了！我再把这条研究方向沉淀进记忆库。
+
+
+🤖 [23:28:57] Bot (MessageType.PLUGIN_CALL)
+🔧 **read_file**
+```
+{"file_path": "MEMORY.md"}
+```
+
+INFO QwenPaw_project\qwenpaw\governance\resource_governor.py:292 | 2026-08-11 23:28:57 | governance decision: tool=Read target='C:\\Users\\wzlin\\.qwenpaw\\workspaces\\default\\MEMORY.md' action=allow source=user_rules sandbox=- reason=Read-only file access (global)
+
+🤖 [23:28:57] Bot (MessageType.PLUGIN_CALL_OUTPUT)
+✅ **read_file**:
+```
+# 🧠 长期记忆库
+
+> 最后更新: 2026-08-11
+
+---
+
+## 〇、用户基本信息
+
+- 姓名：李雷
+- 工作单位：平安银行
+- 负责业务：投顾业务（投资顾问业务）
+- 信息来源：用户自述（2026-08-11，用户主动告知）
+
+---
+
+## 一、核心业务决策
+
+（待沉淀）
+
+---
+
+## 二、用户偏好确认
+
+（待沉淀）
+
+---
+
+## 三、高价值可复用经验
+
+（待沉淀）
+
+---
+
+## 四、技术栈与配置状态
+
+（待沉淀）
+
+---
+
+## 五、废弃与已淘汰条目
+
+（无）
+
+```
+
+INFO QwenPaw_project\qwenpaw\agents\context\scroll\manager.py:386 | 2026-08-11 23:28:57 | scroll: compact timing outcome=below_trigger total=1.3ms persist=0.3ms prepare_input=0.7ms count_tokens=0.3ms
+
+🤖 [23:28:59] Bot (MessageType.PLUGIN_CALL)
+🔧 **edit_file**
+```
+{"file_path": "MEMORY.md", "new_text": "## 〇、用户基本信息\n\n- 姓名：李雷\n- 工作单位：平安银行\n- 负责业务：投顾业务（投资顾问业务）\n- 信息来源：用户自述（2026-08-11，用户主动告知）\n\n---\n\n## 〇-1、研究方向\n\n- 研究主题：记忆图谱（Memory Graph）技术\n- 使用模型：DeepSeek 模...
+```
+
+INFO QwenPaw_project\qwenpaw\governance\resource_governor.py:292 | 2026-08-11 23:28:59 | governance decision: tool=Edit target='C:\\Users\\wzlin\\.qwenpaw\\workspaces\\default\\MEMORY.md' action=allow source=fallback sandbox=- reason=AUTO mode: no findings, no rule hit.
+
+🤖 [23:28:59] Bot (MessageType.PLUGIN_CALL_OUTPUT)
+✅ **edit_file**:
+```
+Successfully replaced text in MEMORY.md.
+```
+
+INFO QwenPaw_project\qwenpaw\agents\context\scroll\manager.py:386 | 2026-08-11 23:28:59 | scroll: compact timing outcome=below_trigger total=2.1ms persist=0.5ms prepare_input=1.2ms count_tokens=0.4ms
+INFO:     127.0.0.1:52026 - "GET /api/console/chat/task/task-e17ae045e81e HTTP/1.1" 200 OK
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-11 23:29:01 | Episode created: ep_0a4f82b1cc6d (2 msgs)
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:275 | 2026-08-11 23:29:01 | Saved session state to C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+
+🤖 [23:29:01] Bot (MessageType.MESSAGE)
+已记录！✅ 你的研究方向已补充进长期记忆：
+
+- **研究主题**：记忆图谱（Memory Graph）技术
+- **使用模型**：DeepSeek
+
+至此你的记忆档案包含两部分：
+
+| 维度 | 内容 |
+|---|---|
+| 👤 职业背景 | 平安银行 · 投顾业务 |
+| 🔬 研究方向 | 记忆图谱技术 · DeepSeek 模型 |
+
+如果研究中有具体项目、常用工具或进展，也欢迎继续告诉我，我会持续帮你维护这份记忆库。
+
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:426 | 2026-08-11 23:29:01 | Get session state dict from C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+📝 Turn 12.0K (in 11.9K · out 136) · Context 2.2K / 131.1K (1.7%)
+INFO QwenPaw_project\qwenpaw\app\channels\base.py:1715 | 2026-08-11 23:29:01 | Usage for session task1_e2e_session: {'provider_id': 'deepseek', 'model_name': 'deepseek-v4-flash', 'prompt_tokens': 11899, 'completion_tokens': 136, 'total_tokens': 12035, 'context_size': 131072, 'compact_threshold': 0.8}
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:380 | 2026-08-11 23:29:01 | Updated session state key 'agent.state' in C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+INFO QwenPaw_project\qwenpaw\app\channels\console\channel.py:465 | 2026-08-11 23:29:01 | console stream done: event_count=435 has_response=True
+INFO:     127.0.0.1:52031 - "GET /api/console/chat/task/task-e17ae045e81e HTTP/1.1" 200 OK
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-11 23:29:12 | Slow path done for ep_0a4f82b1cc6d: entities=5, atoms={'added': 3, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO:     127.0.0.1:57847 - "POST /api/console/chat/task HTTP/1.1" 200 OK
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:306 | 2026-08-11 23:29:23 | Load session state from C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+INFO QwenPaw_project\qwenpaw\runtime\builder.py:478 | 2026-08-11 23:29:23 | Governance started: dir=C:\Users\wzlin\.qwenpaw\workspaces\default
+INFO QwenPaw_project\qwenpaw\agents\context\__init__.py:151 | 2026-08-11 23:29:23 | scroll: wiring components (workspace_dir=C:\Users\wzlin\.qwenpaw\workspaces\default, session_id=task1_e2e_session)
+INFO QwenPaw_project\qwenpaw\runtime\builder.py:922 | 2026-08-11 23:29:23 | scroll: sandbox unavailable or disabled for recall_history_python — registering only the structured recall_history tool (no approval prompt, works without a sandbox)
+INFO QwenPaw_project\qwenpaw\runtime\builder.py:377 | 2026-08-11 23:29:23 | builder: built agent for session=task1_e2e_session agent=default model=deepseek/deepseek-v4-flash tools=23
+INFO QwenPaw_project\qwenpaw\agents\context\scroll\manager.py:386 | 2026-08-11 23:29:23 | scroll: compact timing outcome=below_trigger total=4.9ms persist=3.3ms prepare_input=1.2ms count_tokens=0.4ms
+INFO:     127.0.0.1:57851 - "GET /api/console/chat/task/task-01d478fb8715 HTTP/1.1" 200 OK
+
+🤖 [23:29:26] Bot (MessageType.REASONING)
+The memory search returned the stored memories. Let me also verify by checking MEMORY.md to confirm the details. Actually, the memory search already gave me a good overview. Let me recall what the user told me:
+
+1. 姓名：李雷
+2. 工作单位：平安银行
+3. 负责业务：投顾业务（投资顾问业务）
+4. 研究方向：记忆图谱（Memory Graph）技术，使用 DeepSeek 模型
+
+I can answer based on this. Let me provide a comprehensive review of what the user told me.
+
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-11 23:29:27 | Episode created: ep_a215107950f8 (2 msgs)
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:275 | 2026-08-11 23:29:27 | Saved session state to C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+
+🤖 [23:29:27] Bot (MessageType.MESSAGE)
+当然记得！让我回顾一下你告诉过我的所有信息：
+
+## 👤 你是谁
+- **姓名**：李雷
+
+## 💼 你的工作
+- **工作单位**：平安银行
+- **负责业务**：投顾业务（投资顾问业务）
+
+## 🔬 你的研究
+- **研究方向**：记忆图谱（Memory Graph）技术
+- **使用模型**：DeepSeek 模型
+
+---
+
+以上信息都是你本人主动告知的（2026-08-11），已全部沉淀在我的长期记忆库中，置信度均为 95%。你可以随时问我、让我回忆这些信息，我不会忘记。👍
+
+如果你想补充或修正任何内容，也可以直接告诉我。
+
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:426 | 2026-08-11 23:29:27 | Get session state dict from C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+📝 Turn 12.8K (in 12.5K · out 281) · Context 2.8K / 131.1K (2.2%)
+INFO QwenPaw_project\qwenpaw\app\channels\base.py:1715 | 2026-08-11 23:29:27 | Usage for session task1_e2e_session: {'provider_id': 'deepseek', 'model_name': 'deepseek-v4-flash', 'prompt_tokens': 12516, 'completion_tokens': 281, 'total_tokens': 12797, 'context_size': 131072, 'compact_threshold': 0.8}
+INFO QwenPaw_project\qwenpaw\app\chats\session.py:380 | 2026-08-11 23:29:27 | Updated session state key 'agent.state' in C:\Users\wzlin\.qwenpaw\workspaces\default\sessions\console\task1_e2e_user_task1_e2e_session.json successfully.
+INFO QwenPaw_project\qwenpaw\app\channels\console\channel.py:465 | 2026-08-11 23:29:27 | console stream done: event_count=284 has_response=True
+INFO:     127.0.0.1:57856 - "GET /api/console/chat/task/task-01d478fb8715 HTTP/1.1" 200 OK
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-11 23:29:39 | Slow path done for ep_a215107950f8: entities=5, atoms={'added': 4, 'updated': 0, 'deleted': 0, 'noop': 0}

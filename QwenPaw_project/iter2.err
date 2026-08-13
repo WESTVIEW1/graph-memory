@@ -1,0 +1,147 @@
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\sqlite_db.py:155 | 2026-08-12 01:20:16 | SQLiteGraphDB connected to E:\平安银行\C端投顾\记忆\GraphMemory0808\QwenPaw_project\locomo_eval_iter2.db
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:22 | Episode created: ep_2b7f52b47198 (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:29 | Episode created: ep_779103d6c039 (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:32 | Episode created: ep_cd3767d8bae8 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:34 | Episode created: ep_11172b9c5e50 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:36 | Episode created: ep_57a77b9e7af9 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:39 | Episode created: ep_7a549fea2560 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:43 | Episode created: ep_4ef86a0ba65a (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:46 | Episode created: ep_8bb7701392fb (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:48 | Episode created: ep_46cb00fcf823 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:20:53 | Episode created: ep_88142bf19389 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:06 | Episode created: ep_5c67b4699730 (10 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:13 | Episode created: ep_8bb5c445c63b (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:16 | Episode created: ep_7e70364dcd1d (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:24 | Episode created: ep_cde37b48085b (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:29 | Episode created: ep_0ac0b3136a04 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:31 | Episode created: ep_cd21820c99de (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:36 | Episode created: ep_d85a9f2a1271 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:41 | Episode created: ep_c538c48ef1ed (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:43 | Episode created: ep_5acd1171ea35 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:55 | Episode created: ep_a1f9acdf4f4f (10 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:21:59 | Episode created: ep_ba33b87eae5b (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:07 | Episode created: ep_ca2b5e321720 (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:16 | Episode created: ep_472d901d3bf9 (9 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:19 | Episode created: ep_7973dedbf78e (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:23 | Episode created: ep_ccb004044c52 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:25 | Episode created: ep_31b08da36cff (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:31 | Episode created: ep_2b7c03cc03c8 (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:42 | Episode created: ep_157506f83d9a (10 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:46 | Episode created: ep_e098d98118e0 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:22:54 | Episode created: ep_95bc92a44ae9 (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:00 | Episode created: ep_332b02d2b9ff (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:05 | Episode created: ep_659a7d46cc69 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:08 | Episode created: ep_608b3da2c143 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:14 | Episode created: ep_3394ab8c4a4b (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:17 | Episode created: ep_257bdf29098f (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:19 | Episode created: ep_7a7f657671a5 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:22 | Episode created: ep_024969964de8 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:24 | Episode created: ep_bcc67c32493e (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:26 | Episode created: ep_730c5d1405fa (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:29 | Episode created: ep_4a5a29484c39 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:31 | Episode created: ep_294d4d712cea (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:37 | Episode created: ep_f753f12a72eb (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:23:37 | Episode created: ep_e76b57343a32 (2 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:23:51 | Slow path done for ep_2b7f52b47198: entities=3, atoms={'added': 3, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:24:18 | Slow path done for ep_779103d6c039: entities=3, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:24:41 | Slow path done for ep_cd3767d8bae8: entities=3, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:25:12 | Slow path done for ep_11172b9c5e50: entities=3, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:25:30 | Slow path done for ep_57a77b9e7af9: entities=4, atoms={'added': 4, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:26:07 | Slow path done for ep_7a549fea2560: entities=4, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:26:32 | Slow path done for ep_4ef86a0ba65a: entities=2, atoms={'added': 5, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:26:52 | Slow path done for ep_8bb7701392fb: entities=2, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:27:10 | Slow path done for ep_46cb00fcf823: entities=2, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:27:35 | Slow path done for ep_88142bf19389: entities=5, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:28:08 | Slow path done for ep_5c67b4699730: entities=5, atoms={'added': 9, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:28:50 | Slow path done for ep_8bb5c445c63b: entities=8, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:29:12 | Slow path done for ep_7e70364dcd1d: entities=1, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:29:41 | Slow path done for ep_cde37b48085b: entities=6, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:30:18 | Slow path done for ep_0ac0b3136a04: entities=7, atoms={'added': 11, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:30:35 | Slow path done for ep_cd21820c99de: entities=2, atoms={'added': 4, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:31:05 | Slow path done for ep_d85a9f2a1271: entities=3, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:31:26 | Slow path done for ep_c538c48ef1ed: entities=3, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:31:53 | Slow path done for ep_5acd1171ea35: entities=4, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:32:30 | Slow path done for ep_a1f9acdf4f4f: entities=5, atoms={'added': 9, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:32:54 | Slow path done for ep_ba33b87eae5b: entities=5, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:33:19 | Slow path done for ep_ca2b5e321720: entities=4, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:33:55 | Slow path done for ep_472d901d3bf9: entities=3, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:34:17 | Slow path done for ep_7973dedbf78e: entities=3, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:34:48 | Slow path done for ep_ccb004044c52: entities=4, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:35:22 | Slow path done for ep_31b08da36cff: entities=2, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:35:52 | Slow path done for ep_2b7c03cc03c8: entities=5, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:36:28 | Slow path done for ep_157506f83d9a: entities=8, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:37:03 | Slow path done for ep_e098d98118e0: entities=4, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:37:39 | Slow path done for ep_95bc92a44ae9: entities=7, atoms={'added': 9, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:38:03 | Slow path done for ep_332b02d2b9ff: entities=4, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:38:27 | Slow path done for ep_659a7d46cc69: entities=3, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:38:54 | Slow path done for ep_608b3da2c143: entities=5, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:39:15 | Slow path done for ep_3394ab8c4a4b: entities=3, atoms={'added': 4, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:39:41 | Slow path done for ep_257bdf29098f: entities=3, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:40:13 | Slow path done for ep_7a7f657671a5: entities=6, atoms={'added': 9, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:41:04 | Slow path done for ep_024969964de8: entities=3, atoms={'added': 14, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:41:38 | Slow path done for ep_bcc67c32493e: entities=2, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:42:11 | Slow path done for ep_730c5d1405fa: entities=5, atoms={'added': 9, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:42:41 | Slow path done for ep_4a5a29484c39: entities=3, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:42:57 | Slow path done for ep_294d4d712cea: entities=3, atoms={'added': 1, 'updated': 0, 'deleted': 0, 'noop': 2}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:43:25 | Slow path done for ep_f753f12a72eb: entities=4, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:43:42 | Slow path done for ep_e76b57343a32: entities=2, atoms={'added': 4, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:00 | Episode created: ep_0a6e1f12495f (10 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:07 | Episode created: ep_e7f6a0e0ed1f (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:09 | Episode created: ep_9f3c803dd588 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:12 | Episode created: ep_55c2a504252a (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:22 | Episode created: ep_7b9e4e8af51c (9 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:24 | Episode created: ep_a55fb90482bc (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:32 | Episode created: ep_737f12b58b2d (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:34 | Episode created: ep_29c8ef428c27 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:46 | Episode created: ep_8a61a134980b (9 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:49 | Episode created: ep_79c58ed788a9 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:51 | Episode created: ep_b184d2fa35c0 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:47:56 | Episode created: ep_8a008af5c173 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:01 | Episode created: ep_c490945ebaef (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:04 | Episode created: ep_8221109a6b83 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:07 | Episode created: ep_2721b198743a (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:13 | Episode created: ep_83f196652fb7 (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:15 | Episode created: ep_e413f6576e66 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:25 | Episode created: ep_9eeb461240f2 (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:31 | Episode created: ep_e30d91a3b996 (7 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:46 | Episode created: ep_f525abb5b122 (11 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:48 | Episode created: ep_42123e910a37 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:50 | Episode created: ep_554f468595e7 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:52 | Episode created: ep_150118c02b0d (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:54 | Episode created: ep_f6655fa40cc7 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:57 | Episode created: ep_9d410355c5d2 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:48:59 | Episode created: ep_e5906f065931 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:49:09 | Episode created: ep_5a87e3cb947e (8 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:49:14 | Episode created: ep_29e95180b3ad (6 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:49:17 | Episode created: ep_ffcf96d61202 (5 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:245 | 2026-08-12 01:49:17 | Episode created: ep_baa26118d244 (3 msgs)
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:49:50 | Slow path done for ep_0a6e1f12495f: entities=4, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:50:13 | Slow path done for ep_e7f6a0e0ed1f: entities=3, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:50:37 | Slow path done for ep_9f3c803dd588: entities=5, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:50:59 | Slow path done for ep_55c2a504252a: entities=6, atoms={'added': 5, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:51:47 | Slow path done for ep_7b9e4e8af51c: entities=7, atoms={'added': 10, 'updated': 2, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:52:27 | Slow path done for ep_a55fb90482bc: entities=3, atoms={'added': 9, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:53:01 | Slow path done for ep_737f12b58b2d: entities=4, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:53:32 | Slow path done for ep_29c8ef428c27: entities=4, atoms={'added': 8, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:54:01 | Slow path done for ep_8a61a134980b: entities=4, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:54:34 | Slow path done for ep_79c58ed788a9: entities=2, atoms={'added': 8, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:55:04 | Slow path done for ep_b184d2fa35c0: entities=2, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:55:39 | Slow path done for ep_8a008af5c173: entities=7, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:56:18 | Slow path done for ep_c490945ebaef: entities=6, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:56:50 | Slow path done for ep_8221109a6b83: entities=4, atoms={'added': 7, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:57:17 | Slow path done for ep_2721b198743a: entities=4, atoms={'added': 4, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:58:05 | Slow path done for ep_83f196652fb7: entities=4, atoms={'added': 10, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:58:08 | Slow path done for ep_e413f6576e66: entities=0, atoms={'added': 0, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:58:48 | Slow path done for ep_9eeb461240f2: entities=5, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 01:59:23 | Slow path done for ep_e30d91a3b996: entities=4, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:00:04 | Slow path done for ep_f525abb5b122: entities=4, atoms={'added': 10, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:00:19 | Slow path done for ep_42123e910a37: entities=3, atoms={'added': 1, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:00:39 | Slow path done for ep_554f468595e7: entities=2, atoms={'added': 3, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:01:02 | Slow path done for ep_150118c02b0d: entities=4, atoms={'added': 3, 'updated': 0, 'deleted': 0, 'noop': 2}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:01:24 | Slow path done for ep_f6655fa40cc7: entities=4, atoms={'added': 4, 'updated': 1, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:01:49 | Slow path done for ep_9d410355c5d2: entities=4, atoms={'added': 6, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:02:08 | Slow path done for ep_e5906f065931: entities=4, atoms={'added': 2, 'updated': 1, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:02:47 | Slow path done for ep_5a87e3cb947e: entities=6, atoms={'added': 11, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:03:31 | Slow path done for ep_29e95180b3ad: entities=8, atoms={'added': 10, 'updated': 0, 'deleted': 0, 'noop': 1}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:03:48 | Slow path done for ep_ffcf96d61202: entities=3, atoms={'added': 4, 'updated': 0, 'deleted': 0, 'noop': 0}
+INFO QwenPaw_project\qwenpaw\agents\memory\pcmg_lite\pipeline.py:380 | 2026-08-12 02:04:08 | Slow path done for ep_baa26118d244: entities=2, atoms={'added': 4, 'updated': 0, 'deleted': 0, 'noop': 1}
